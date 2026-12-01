@@ -1,0 +1,23 @@
+# Glossary
+
+- **ACF**: autocorrelation function. Applied per pixel over time in a kymograph. Its decay time **τ** measures how fast things change at that position.
+- **Annular region**: the ring of fluctuating FG domains around the CP, where facilitated transport is thought to happen.
+- **BD**: Brownian dynamics, the simulation method of the NPC simulator.
+- **CNT**: central transporter, the channel of the NPC (~50 nm wide in yeast).
+- **CP**: central plug, the dense mobile cluster at the pore centre, mostly Kaps and cargo. **+CP / −CP** = with or without a plug.
+- **FG Nup / FG repeats / FG domain**: nucleoporins with long disordered domains rich in phenylalanine-glycine motifs. Flavours: **FxFG** (less cohesive), **GLFG** (more cohesive).
+- **Fast axis / slow axis**: in raster scanning, x (pixel-to-pixel, fast) and y (row-to-row, slow).
+- **HS-AFM**: high-speed atomic force microscopy. **HS-AFM-LS**: its line-scanning mode.
+- **IMP**: Integrative Modeling Platform, the framework the NPC simulator (`npctransport`) is built on.
+- **Kap / karyopherin**: a family of NTRs. **Kap95** = yeast importin-β (main import receptor). **Kap60** = its adaptor (importin-α).
+- **Kymograph**: image of position (along the scan line) × time, produced by line scanning.
+- **Non-rasterized image**: simulated HS-AFM image with an infinitely fast tip, i.e. one time instant. Used as ground truth.
+- **NPC**: nuclear pore complex.
+- **NTR**: nuclear transport receptor (≈ Kap in yeast).
+- **NuPOD**: "Nups organized on DNA", a DNA-origami NPC mimic.
+- **Nup**: nucleoporin. **Nsp1** = the most abundant yeast FG Nup.
+- **Passive vs facilitated vs active transport**: free diffusion of small molecules / NTR-assisted diffusion / Ran-driven directional transport.
+- **RanGTP gradient**: an energy-carrying concentration difference across the nuclear envelope that gives transport its direction.
+- **Rasterized image**: realistic simulated HS-AFM image in which each pixel is taken at a different time.
+- **τ_tip**: in the simulator, the time the tip spends per pixel (1/10/100 ns).
+- **Virtual gating**: the model in which flexible FG repeats form an entropic barrier.
