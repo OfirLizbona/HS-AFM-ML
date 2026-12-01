@@ -32,7 +32,8 @@ Validation against experiment (Kozai 2023 preprint):
   2. **Density maps:** time series of 3D arrays
   3. **Rasterized HS-AFM images:** realistic scans (model input)
   4. **Non-rasterized HS-AFM images:** infinite-speed tip (used for labels)
-- Underlying NPC model: **minimized** — 32 FG domains anchored on a torus in 4 layers × 8. Torus R = 11 nm, r = 7.5 nm, so the pore is ~22 nm in diameter (see [[open-questions]]).
+- Underlying NPC model: **minimized** — 32 FG domains anchored on a torus in 4 layers × 8. The pore is 18.5 nm in radius at the slab faces and ~11 nm at the midplane, so ~22 nm across at the narrowest (see [[open-questions]]).
+- **On disk:** `/cs/labs/ravehb/roi.eliasian/NpcTransportExperiment/HS-AFM-Dataset/dataset/`, with the NPC runs in `mini_*` and the AFM pickles in `afm/new/mini_*_40x40`. Full layout and file formats in [[dataset-map]]. Note: the 1/10/100 ns variants also differ in simulated length (33 / 150 / 680 µs), and each pickle has only ~1–4 raster images but thousands of non-rasterized maps.
 
 ## Label generation (tracking algorithm)
 - Applied to the non-rasterized image series. First spatio-temporal averaging, then per frame a **single point**: the local maximum inside the central channel (radius < outer constriction).
